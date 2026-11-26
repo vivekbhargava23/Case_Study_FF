@@ -1,0 +1,4 @@
+split,forecast_start,forecast_end,origin
+development_1,2017-05-24,2017-06-20,2017-05-23
+development_2,2017-06-21,2017-07-18,2017-06-20
+final_test,2017-07-19,2017-08-15,2017-07-18

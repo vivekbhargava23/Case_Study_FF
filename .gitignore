@@ -1,0 +1,8 @@
+/outputs/*
+!/outputs/fixed_stores.csv
+!/outputs/series_daily.csv
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.local/

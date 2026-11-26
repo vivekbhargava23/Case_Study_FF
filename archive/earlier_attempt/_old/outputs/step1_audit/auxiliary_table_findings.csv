@@ -1,0 +1,19 @@
+table,severity,check,value,details
+stores,ok,missing cells,0,Store metadata missing-cell count.
+stores,ok,store coverage vs train,54,Metadata rows cover 54 training stores; extras=[]; missing=[].
+stores,ok,metadata cardinality,22 cities; 16 states; 5 types; 17 clusters,Categorical metadata provide multiple store groupings; no ordinal meaning should be assumed for cluster labels.
+holidays_events,info,multiple records per date,69,Rows on dates having more than one holiday/event record; this can be legitimate across locales and must not be collapsed blindly.
+holidays_events,info,transferred records,12,Transferred holidays need interpretation alongside Transfer records; the source flag is not a direct closure indicator.
+holidays_events,info,outside training date range,64,Holiday/event rows outside the training sales period.
+oil,warning,missing price values,43,Explicit NA values in the oil price column; no imputation is performed.
+oil,info,calendar dates absent,486,Oil is not a daily calendar-complete series (weekends/market closures are expected contributors).
+oil,ok,duplicate dates,0,Oil date-key duplication count.
+transactions,ok,duplicate store-date keys,0,Transaction table business-key duplication count.
+transactions,ok,nonpositive transactions,0,Rows with zero or negative transaction counts.
+transactions,info,training store-dates without transaction row,7448,Absence may reflect pre-opening periods or closures and is not automatically missing data.
+test,ok,date-store-family grid,28512/28512,Observed versus expected rows from test dates x training stores x training families.
+test,ok,temporal separation from train,2017-08-15 -> 2017-08-16,Last training date and first test date.
+test,ok,key domains match train,28512,Test store and family domains compared with train.
+sample_submission,ok,IDs align with test,True,Row count and ordered IDs compared with test.
+sample_submission,info,placeholder sales distribution,"unique=1, zero_share=1.000","Submission values are a template, not observed outcomes."
+sample_submission,ok,duplicate IDs,0,Submission identifier duplication count.

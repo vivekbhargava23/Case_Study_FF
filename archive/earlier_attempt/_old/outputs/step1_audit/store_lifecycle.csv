@@ -1,0 +1,55 @@
+store_nbr,city,state,type,cluster,first_transaction_date,last_transaction_date,transaction_observation_days,first_positive_sales_date,last_positive_sales_date,recent_90_total_sales,recent_90_active_days,lifecycle_note
+1,Quito,Pichincha,D,13,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,946305.1,90,active at dataset start; active through recent period
+2,Quito,Pichincha,D,13,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,1357758.5,90,active at dataset start; active through recent period
+3,Quito,Pichincha,D,8,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,3332115.0,90,active at dataset start; active through recent period
+4,Quito,Pichincha,D,9,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,1160762.0,90,active at dataset start; active through recent period
+5,Santo Domingo,Santo Domingo de los Tsachilas,D,4,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,913550.75,90,active at dataset start; active through recent period
+6,Quito,Pichincha,D,13,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,1607362.4,90,active at dataset start; active through recent period
+7,Quito,Pichincha,D,8,2013-01-02,2017-08-15,1675,2013-01-02,2017-08-15,1812720.5,90,active at dataset start; active through recent period
+8,Quito,Pichincha,D,8,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,2001663.0,90,active at dataset start; active through recent period
+9,Quito,Pichincha,B,6,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,1653166.0,90,active at dataset start; active through recent period
+10,Quito,Pichincha,C,15,2013-01-02,2017-08-15,1675,2013-01-02,2017-08-15,578608.75,90,active at dataset start; active through recent period
+11,Cayambe,Pichincha,B,6,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,1803763.1,90,active at dataset start; active through recent period
+12,Latacunga,Cotopaxi,C,15,2013-01-02,2017-08-15,1616,2013-01-02,2017-08-15,709103.94,90,active at dataset start; active through recent period
+13,Latacunga,Cotopaxi,C,15,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,624950.2,90,active at dataset start; active through recent period
+14,Riobamba,Chimborazo,C,7,2013-01-02,2017-08-15,1638,2013-01-02,2017-08-15,754441.3,90,active at dataset start; active through recent period
+15,Ibarra,Imbabura,C,15,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,709561.0,90,active at dataset start; active through recent period
+16,Santo Domingo,Santo Domingo de los Tsachilas,C,3,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,615091.3,90,active at dataset start; active through recent period
+17,Quito,Pichincha,C,12,2013-01-02,2017-08-15,1674,2013-01-02,2017-08-15,1281945.2,90,active at dataset start; active through recent period
+18,Quito,Pichincha,B,16,2013-01-02,2017-08-15,1566,2013-01-02,2017-08-15,971641.75,90,active at dataset start; active through recent period
+19,Guaranda,Bolivar,C,15,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,836220.2,90,active at dataset start; active through recent period
+20,Quito,Pichincha,B,6,2015-02-13,2017-08-15,909,2015-02-13,2017-08-15,1450417.4,90,positive sales begin later (2015-02-13); active through recent period
+21,Santo Domingo,Santo Domingo de los Tsachilas,B,6,2015-07-24,2017-08-15,748,2015-07-24,2017-08-15,1211314.8,90,positive sales begin later (2015-07-24); active through recent period
+22,Puyo,Pastaza,C,7,2015-10-09,2017-08-15,671,2015-10-09,2017-08-15,624768.25,90,positive sales begin later (2015-10-09); active through recent period
+23,Ambato,Tungurahua,D,9,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,734232.2,90,active at dataset start; active through recent period
+24,Guayaquil,Guayas,D,1,2013-01-02,2017-08-15,1577,2013-01-02,2017-08-15,1610553.4,90,active at dataset start; active through recent period
+25,Salinas,Santa Elena,D,1,2013-01-01,2017-08-15,1615,2013-01-01,2017-08-15,726368.2,90,active at dataset start; active through recent period
+26,Guayaquil,Guayas,D,10,2013-01-02,2017-08-15,1678,2013-01-02,2017-08-15,458383.22,90,active at dataset start; active through recent period
+27,Daule,Guayas,D,1,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,1382910.2,90,active at dataset start; active through recent period
+28,Guayaquil,Guayas,E,10,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,1389859.6,90,active at dataset start; active through recent period
+29,Guayaquil,Guayas,E,10,2015-03-20,2017-08-15,874,2015-03-20,2017-08-15,1127406.5,90,positive sales begin later (2015-03-20); active through recent period
+30,Guayaquil,Guayas,C,3,2013-01-02,2017-08-15,1655,2013-01-02,2017-08-15,590191.1,90,active at dataset start; active through recent period
+31,Babahoyo,Los Rios,B,10,2013-01-02,2017-08-15,1678,2013-01-02,2017-08-15,1252873.9,90,active at dataset start; active through recent period
+32,Guayaquil,Guayas,C,3,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,429062.22,90,active at dataset start; active through recent period
+33,Quevedo,Los Rios,C,3,2013-01-02,2017-08-15,1678,2013-01-02,2017-08-15,895276.44,90,active at dataset start; active through recent period
+34,Guayaquil,Guayas,B,6,2013-01-02,2017-08-15,1678,2013-01-02,2017-08-15,964151.5,90,active at dataset start; active through recent period
+35,Playas,Guayas,C,3,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,487993.2,90,active at dataset start; active through recent period
+36,Libertad,Guayas,E,10,2013-05-09,2017-08-15,1551,2013-05-09,2017-08-15,1060830.8,90,positive sales begin later (2013-05-09); active through recent period
+37,Cuenca,Azuay,D,2,2013-01-02,2017-08-15,1678,2013-01-02,2017-08-15,1237376.4,90,active at dataset start; active through recent period
+38,Loja,Loja,D,4,2013-01-02,2017-08-15,1678,2013-01-02,2017-08-15,1206870.5,90,active at dataset start; active through recent period
+39,Cuenca,Azuay,B,6,2013-01-02,2017-08-15,1678,2013-01-02,2017-08-15,1524005.5,90,active at dataset start; active through recent period
+40,Machala,El Oro,C,3,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,1439767.4,90,active at dataset start; active through recent period
+41,Machala,El Oro,D,4,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,1243253.8,90,active at dataset start; active through recent period
+42,Cuenca,Azuay,D,2,2015-08-21,2017-08-15,720,2015-08-21,2017-08-15,1176752.9,90,positive sales begin later (2015-08-21); active through recent period
+43,Esmeraldas,Esmeraldas,E,10,2013-01-02,2017-08-15,1672,2013-01-02,2017-08-15,1375576.0,90,active at dataset start; active through recent period
+44,Quito,Pichincha,A,5,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,4069915.2,90,active at dataset start; active through recent period
+45,Quito,Pichincha,A,11,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,3758039.5,90,active at dataset start; active through recent period
+46,Quito,Pichincha,A,14,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,2821838.2,90,active at dataset start; active through recent period
+47,Quito,Pichincha,A,14,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,3479963.5,90,active at dataset start; active through recent period
+48,Quito,Pichincha,A,14,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,2305166.0,90,active at dataset start; active through recent period
+49,Quito,Pichincha,A,11,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,3190573.0,90,active at dataset start; active through recent period
+50,Ambato,Tungurahua,A,14,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,1933509.0,90,active at dataset start; active through recent period
+51,Guayaquil,Guayas,A,17,2013-01-02,2017-08-15,1677,2013-01-02,2017-08-15,2160482.0,90,active at dataset start; active through recent period
+52,Manta,Manabi,A,11,2017-04-20,2017-08-15,118,2017-04-20,2017-08-15,2009680.9,90,positive sales begin later (2017-04-20); active through recent period
+53,Manta,Manabi,D,13,2014-05-29,2017-08-15,1167,2014-05-29,2017-08-15,1063743.1,90,positive sales begin later (2014-05-29); active through recent period
+54,El Carmen,Manabi,C,3,2013-01-02,2017-08-15,1676,2013-01-02,2017-08-15,928004.8,90,active at dataset start; active through recent period

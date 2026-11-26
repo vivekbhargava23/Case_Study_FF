@@ -1,0 +1,8 @@
+table,file_name,rows,columns,date_min,date_max,missing_cells,duplicate_rows,duplicate_business_keys,business_key
+train,train.csv,3000888,6,2013-01-01,2017-08-15,0,0,0,date + store_nbr + family
+test,test.csv,28512,5,2017-08-16,2017-08-31,0,0,0,date + store_nbr + family
+stores,stores.csv,54,5,,,0,0,0,store_nbr
+holidays_events,holidays_events.csv,350,6,2012-03-02,2017-12-26,0,0,0,date + type + locale + locale_name + description + transferred
+oil,oil.csv,1218,2,2013-01-01,2017-08-31,43,0,0,date
+transactions,transactions.csv,83488,3,2013-01-01,2017-08-15,0,0,0,date + store_nbr
+sample_submission,sample_submission.csv,28512,2,,,0,0,0,id

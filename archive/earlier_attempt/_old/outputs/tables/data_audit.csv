@@ -1,0 +1,12 @@
+check,value
+train_rows,3000888
+train_start,2013-01-01
+train_end,2017-08-15
+train_days,1684
+stores,54
+families,33
+series,1782
+complete_daily_grid,True
+zero_sales_share,0.3129506999261552
+test_days,16
+transactions_end,2017-08-15
